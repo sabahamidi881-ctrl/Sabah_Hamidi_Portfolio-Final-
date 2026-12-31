@@ -1,0 +1,292 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+  
+  body {
+    font-family: Arial, sans-serif;
+    background: #fff;
+    color: #292333;
+    line-height: 1.7;
+  }
+  
+  .container {
+    width: 90%;
+    margin: auto;
+  }
+  
+  .header {
+    background: #fff;
+    border-bottom: 1px solid #eee5f5;
+  }
+  
+  .nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 0;
+  }
+  
+  .logo {
+    background: linear-gradient(120deg, #8b35c9, #c000ff);
+    color: white;
+    text-decoration: none;
+    font-size: 22px;
+    font-weight: bold;
+    padding: 5px 14px;
+    border-radius: 8px;
+  }
+  
+  nav a {
+    color: #40364b;
+    text-decoration: none;
+    margin-left: 18px;
+    font-size: 14px;
+  }
+  
+  nav a:hover,
+  nav a.active {
+    color: #a000e8;
+  }
+  
+  .hero {
+    background: #fff;
+    padding: 70px 0;
+  }
+  
+  .hero-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  .small-title {
+    color: #a000e8;
+    font-size: 13px;
+    font-weight: bold;
+  }
+  
+  h1 {
+    font-size: 42px;
+    margin: 10px 0;
+  }
+  
+  h1 span {
+    color: #a000e8;
+  }
+  
+  .hero h2 {
+    font-size: 20px;
+    font-weight: normal;
+    color: #665b70;
+  }
+  
+  .intro {
+    margin: 20px 0;
+    color: #706879;
+  }
+  
+  .hero-icon {
+    background: linear-gradient(135deg, #f1dfff, #c000ff);
+    color: white;
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 80px;
+  }
+  
+  .button {
+    display: inline-block;
+    background: linear-gradient(120deg, #8b35c9, #c000ff);
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+  }
+  
+  .button:hover {
+    background: #7622ad;
+  }
+  
+  .section,
+  .light {
+    padding: 60px 0;
+    background: #fff;
+  }
+  
+  .section-title {
+    font-size: 30px;
+    margin: 10px 0 20px;
+  }
+  
+  .section-description {
+    color: #706879;
+    margin-bottom: 20px;
+  }
+  
+  .about-card {
+    background: #fff;
+    border: 1px solid #ead8f5;
+    border-radius: 10px;
+    padding: 20px;
+  }
+  
+  .about-card p {
+    margin-bottom: 10px;
+  }
+  
+  .sub-title {
+    margin: 25px 0 15px;
+    font-size: 20px;
+  }
+  
+  .skills,
+  .blog-grid {
+    display: flex;
+    gap: 15px;
+  }
+  
+  .skill,
+  .blog-card {
+    width: 33%;
+    padding: 15px;
+    border: 1px solid #ead8f5;
+    border-radius: 8px;
+  }
+  
+  .skill {
+    background: #fbf7ff;
+    margin: 5px;
+  }
+  
+  .bar {
+    background: #eee3f5;
+    height: 8px;
+    margin-top: 10px;
+    border-radius: 5px;
+  }
+  
+  .bar i {
+    display: block;
+    background: linear-gradient(90deg, #9b4bd0, #c000ff);
+    height: 8px;
+    border-radius: 5px;
+  }
+  
+  .blog-card {
+    background: #fff;
+  }
+  
+  .blog-card .number {
+    color: #a000e8;
+    font-size: 13px;
+    font-weight: bold;
+  }
+  
+  .blog-card h2 {
+    font-size: 19px;
+    margin: 10px 0;
+  }
+  
+  .blog-card p {
+    color: #706879;
+    font-size: 14px;
+  }
+  
+  .contact-layout {
+    display: flex;
+    gap: 40px;
+  }
+  
+  .contact-layout > div,
+  .contact-form {
+    width: 50%;
+  }
+  
+  .contact-note {
+    color: #806b8d;
+    font-size: 13px;
+    margin-top: 15px;
+  }
+  
+  .contact-form {
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .contact-form label {
+    font-size: 14px;
+    font-weight: bold;
+    margin-top: 10px;
+  }
+  
+  .contact-form input,
+  .contact-form textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #dfcce9;
+    border-radius: 6px;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+  }
+  
+  .contact-form input:focus,
+  .contact-form textarea:focus {
+    outline: 2px solid #d9a8f5;
+  }
+  
+  .contact-form .button {
+    margin-top: 15px;
+  }
+  
+  .form-result {
+    color: #8b35c9;
+    margin-top: 10px;
+  }
+  
+  .footer {
+    background: linear-gradient(120deg, #64218f, #a000e8, #c000ff);
+    color: white;
+    text-align: center;
+    padding: 20px;
+    font-size: 13px;
+  }
+  
+  @media (max-width: 700px) {
+    .nav,
+    .hero-content,
+    .skills,
+    .blog-grid,
+    .contact-layout {
+      flex-direction: column;
+    }
+  
+    nav {
+      margin-top: 15px;
+    }
+  
+    nav a {
+      margin: 5px;
+    }
+  
+    .hero-content {
+      text-align: center;
+    }
+  
+    .hero-icon {
+      margin-top: 25px;
+    }
+  
+    .skill,
+    .blog-card,
+    .contact-layout > div,
+    .contact-form {
+      width: 100%;
+    }
+  }

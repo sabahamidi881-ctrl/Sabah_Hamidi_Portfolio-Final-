@@ -1,0 +1,70 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Sabah's Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="container nav">
+      <a class="logo" href="index.html">S</a>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About Me</a>
+        <a href="blog.html">Blog</a>
+        <a class="active" href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main>
+    <section class="section">
+      <div class="container contact-layout">
+        <div>
+          <p class="small-title">SAY HELLO</p>
+          <h1 class="section-title">Contact Me</h1>
+          <p class="section-description">
+            Have a question or suggestion? You can send me a message using this form.
+          </p>
+          <p class="contact-note">
+            This is a demo form. It does not send messages to a real email address.
+          </p>
+        </div>
+
+        <form id="contact-form" class="contact-form">
+          <label for="fullName">Full Name</label>
+          <input type="text" id="fullName" placeholder="Enter your full name" required>
+
+          <label for="email">Email Address</label>
+          <input type="email" id="email" placeholder="example@email.com" required>
+
+          <label for="subject">Subject</label>
+          <input type="text" id="subject" placeholder="Message subject" required>
+
+          <label for="message">Message</label>
+          <textarea id="message" rows="4" placeholder="Write your message" required></textarea>
+
+          <button class="button" type="submit">Send Message</button>
+          <p id="form-result" class="form-result" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p>Made with care and practice ❤️</p>
+      <p>© 2026 - All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
